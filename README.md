@@ -26,6 +26,7 @@ is locked read-only.
 ## Known gaps
 - Actions before 2025-11-27 carry 2025-11-27 as `first_seen`, not the date they happened: that is when Govbot's record of this session starts.
 - When this copy was made, OpenStates listed more bills for this session than it holds (the counts are in PROVENANCE.md).
+- GM 21 comes from one catch-up scrape on 2026-12-08 (see PROVENANCE.md).
 
 ## Licence
 Data: CC BY 4.0. Credit "Govbot (Chi Hack Night)".
